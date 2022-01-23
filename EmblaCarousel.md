@@ -1,4 +1,3 @@
-# `EmblaCarousel`
 The `EmblaCarousel` is a container component for holding slides that can be cycled through. Basic slides can be created with the `EmblaSlide` component as children of the `EmblaCarousel` container. 
 
 ---
